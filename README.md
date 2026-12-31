@@ -1,8 +1,11 @@
-# slay-the-crypt
+# Bone Drummer: Prototype
 
 A rhythm deckbuilder demo built with [Bevy](https://bevy.org). The music runs
 constantly, you play at most one note per beat, and each room is faster than
 the last. It plays with the keyboard or a gamepad.
+
+It was called Slay the Crypt, and is the prototype of Bone Drummer, a larger
+game in the making.
 
 ![Composing a turn around the Bat's Swoop and the Skeleton's Strike](docs/screenshots/compose.png)
 

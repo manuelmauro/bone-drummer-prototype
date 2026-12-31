@@ -1,5 +1,5 @@
 //! Detailed logging with `tracing`, to the terminal and to
-//! `logs/slay-the-crypt.log`, so a play session can be read back afterwards.
+//! `logs/bone-drummer-prototype.log`, so a play session can be read back afterwards.
 //! `RUST_LOG` overrides the default filter, as Bevy's `LogPlugin` allows. In
 //! the browser there is no file: logs go to the browser console.
 
@@ -11,11 +11,11 @@ use crate::run::AppState;
 
 /// Where a session's log goes. It is replaced on every launch.
 #[cfg(not(target_arch = "wasm32"))]
-pub const LOG_FILE: &str = "logs/slay-the-crypt.log";
+pub const LOG_FILE: &str = "logs/bone-drummer-prototype.log";
 
 /// The game's own events at debug level; engine noise at warnings only.
 const FILTER: &str = "wgpu=error,naga=warn,bevy_render=warn,bevy_winit=warn,\
-                      slay_the_crypt=debug,crypt_core=debug";
+                      bone_drummer_prototype=debug,crypt_core=debug";
 
 pub fn plugin() -> LogPlugin {
     LogPlugin {
@@ -59,16 +59,16 @@ impl Plugin for DiagnosticsPlugin {
 
 fn log_state(state: Res<State<AppState>>) {
     if state.is_changed() {
-        info!(target: "slay_the_crypt::state", "screen: {:?}", state.get());
+        info!(target: "bone_drummer_prototype::state", "screen: {:?}", state.get());
     }
 }
 
 fn log_focus(mut focus: MessageReader<WindowFocused>) {
     for f in focus.read() {
         if f.focused {
-            info!(target: "slay_the_crypt::window", "window focused");
+            info!(target: "bone_drummer_prototype::window", "window focused");
         } else {
-            warn!(target: "slay_the_crypt::window", "window lost focus");
+            warn!(target: "bone_drummer_prototype::window", "window lost focus");
         }
     }
 }

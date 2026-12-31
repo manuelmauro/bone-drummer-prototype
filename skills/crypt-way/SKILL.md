@@ -1,6 +1,6 @@
 ---
 name: crypt-way
-description: How slay-the-crypt is built — the design documents (PRDs and ADRs) are the specification and only an exact implementation of them is acceptable (features may be deferred, half-implemented mechanics never are), tests come first by default, and there is no backward compatibility. Use before designing, implementing, fixing or refactoring any game mechanic, system, plugin, state, UI or asset pipeline, when deciding whether a refactor is worth doing, and when changing something for speed.
+description: How bone-drummer-prototype is built — the design documents (PRDs and ADRs) are the specification and only an exact implementation of them is acceptable (features may be deferred, half-implemented mechanics never are), tests come first by default, and there is no backward compatibility. Use before designing, implementing, fixing or refactoring any game mechanic, system, plugin, state, UI or asset pipeline, when deciding whether a refactor is worth doing, and when changing something for speed.
 ---
 
 # The crypt way
@@ -43,7 +43,7 @@ design, the design wins and the disagreement is a defect.
 
 ### Defer features, never correctness
 
-Only the ideal implementation is acceptable. What slay-the-crypt implements, it
+Only the ideal implementation is acceptable. What bone-drummer-prototype implements, it
 implements exactly as the design says. Leaving out what no content needs yet is
 fine. Implementing a mechanic imperfectly is not.
 
@@ -148,7 +148,7 @@ There is no CI, so the local run is the gate. `just ci` covers `cargo fmt
 
 ## 3. No backward compatibility
 
-slay-the-crypt has no external consumers to protect. The game ships from one
+bone-drummer-prototype has no external consumers to protect. The game ships from one
 repository. Compatibility layers would add cost and protect nobody.
 
 - **Aim for the optimal solution.** Design what is right for the game and the

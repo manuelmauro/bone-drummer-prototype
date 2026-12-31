@@ -3,7 +3,7 @@ default:
     @just --list
 
 # Run with Bevy dynamic linking for faster incremental builds (dev only, never ship this).
-# The session log is written to logs/slay-the-crypt.log
+# The session log is written to logs/bone-drummer-prototype.log
 dev *args:
     cargo run --features bevy/dynamic_linking {{args}}
 
@@ -26,11 +26,11 @@ install-wasm-bindgen:
 # Build the browser version into target/web and zip it for itch.io
 web:
     cargo build --release --target wasm32-unknown-unknown
-    rm -rf target/web target/slay-the-crypt-web.zip
-    wasm-bindgen --target web --no-typescript --out-dir target/web --out-name slay-the-crypt target/wasm32-unknown-unknown/release/slay-the-crypt.wasm
+    rm -rf target/web target/bone-drummer-prototype-web.zip
+    wasm-bindgen --target web --no-typescript --out-dir target/web --out-name bone-drummer-prototype target/wasm32-unknown-unknown/release/bone-drummer-prototype.wasm
     cp web/index.html web/restart-audio-context.js target/web/
-    cd target/web && zip -qr ../slay-the-crypt-web.zip .
-    @ls -lh target/slay-the-crypt-web.zip
+    cd target/web && zip -qr ../bone-drummer-prototype-web.zip .
+    @ls -lh target/bone-drummer-prototype-web.zip
 
 # Build the browser version and serve it on http://localhost:8000
 web-serve: web
