@@ -109,7 +109,7 @@ fn spawn_title(mut commands: Commands) {
     commands
         .spawn((ui::centred_screen(), DespawnOnExit(AppState::Title)))
         .with_children(|s| {
-            s.spawn(ui::text("SLAY THE CRYPT", 72.0, palette::GOLD));
+            s.spawn(ui::text("BONE DRUMMER: PROTOTYPE", 72.0, palette::GOLD));
             s.spawn(ui::text(
                 "A rhythm deckbuilder demo. The beat is your energy.",
                 20.0,

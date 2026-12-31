@@ -1,6 +1,6 @@
 ---
 name: pr-review
-description: Review a slay-the-crypt pull request with two independent adversarial reviewers and a validator that checks their findings and applies the ones that hold up. Use when a PR is opened or someone asks for one to be reviewed, and before merging a PR that has not been through it. Covers briefing the reviewers, the validator's accept/reject rules, applying fixes test-first on the PR branch, and verifying with just ci.
+description: Review a bone-drummer-prototype pull request with two independent adversarial reviewers and a validator that checks their findings and applies the ones that hold up. Use when a PR is opened or someone asks for one to be reviewed, and before merging a PR that has not been through it. Covers briefing the reviewers, the validator's accept/reject rules, applying fixes test-first on the PR branch, and verifying with just ci.
 ---
 
 # PR review

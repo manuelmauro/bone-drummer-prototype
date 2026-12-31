@@ -1,4 +1,4 @@
-//! The rules of slay-the-crypt, with no Bevy dependency
+//! The rules of Bone Drummer: Prototype, with no Bevy dependency
 //! (pure-beat-stepped-combat-core). The design documents in `docs/` are the
 //! specification; requirement ids such as `combat FR-006` are cited where
 //! each rule is implemented and tested.

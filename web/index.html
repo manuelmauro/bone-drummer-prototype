@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Slay the Crypt</title>
+    <title>Bone Drummer: Prototype</title>
     <style>
       html,
       body {
@@ -37,12 +37,12 @@
   <body>
     <div id="game">
       <canvas id="bevy" tabindex="0"></canvas>
-      <div id="loading">Loading Slay the Crypt…<br />Click the game, then press Enter.</div>
+      <div id="loading">Loading Bone Drummer: Prototype…<br />Click the game, then press Enter.</div>
     </div>
     <!-- Browsers keep audio suspended until the first click or key press. -->
     <script src="./restart-audio-context.js"></script>
     <script type="module">
-      import init from "./slay-the-crypt.js";
+      import init from "./bone-drummer-prototype.js";
       const canvas = document.getElementById("bevy");
       // Keys go to the game once the canvas has focus.
       document.addEventListener("pointerdown", () => canvas.focus());

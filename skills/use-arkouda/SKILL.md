@@ -12,7 +12,7 @@ An arkouda directory is an [Open Knowledge Format](https://github.com/GoogleClou
 
 If a repo has no such directory yet but the `arkouda` binary is installed, this skill is also the right one to reach for: `arkouda new` enforces the schema from the first file.
 
-## In slay-the-crypt
+## In bone-drummer-prototype
 
 - The collection uses arkouda's built-in types: PRDs in `docs/prd/` are the game's design specification, ADRs in `docs/adr/` record how and why it is built that way. The `crypt-way` skill explains why the PRDs are the north star.
 - Every game mechanic is specified in a PRD before it is implemented. Number its requirements inside `## Requirements` (`FR-001`, `FR-002`…) so code and tests can cite them as `<prd-id> FR-004`.

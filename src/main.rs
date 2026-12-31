@@ -1,4 +1,4 @@
-//! slay-the-crypt: the rhythm deckbuilder demo (docs/prd/demo.md).
+//! Bone Drummer: Prototype, the rhythm deckbuilder demo (docs/prd/demo.md).
 
 mod art;
 mod audio;
@@ -23,7 +23,7 @@ fn main() {
             DefaultPlugins
                 .set(WindowPlugin {
                     primary_window: Some(Window {
-                        title: "Slay the Crypt".into(),
+                        title: "Bone Drummer: Prototype".into(),
                         resolution: WindowResolution::new(1280, 720),
                         // judge-input-at-frame-time: no frame-rate cap.
                         present_mode: PresentMode::AutoNoVsync,

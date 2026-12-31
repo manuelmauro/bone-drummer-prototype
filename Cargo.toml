@@ -2,7 +2,7 @@
 members = ["crates/crypt-core"]
 
 [package]
-name = "slay-the-crypt"
+name = "bone-drummer-prototype"
 version = "0.1.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
