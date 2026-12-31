@@ -17,7 +17,7 @@ game in the making.
 ## Play
 
 Play it in the browser on [itch.io](https://gedl.itch.io/slay-the-crypt) or
-[GitHub Pages](https://manuelmauro.github.io/slay-the-crypt/) (built from
+[GitHub Pages](https://manuelmauro.github.io/bone-drummer-prototype/) (built from
 `main` on every push), or build it yourself:
 
 ```sh
